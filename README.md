@@ -1,10 +1,16 @@
 # PsychEthicsEval
 
-Core experimental code for our PsychEthicsEval work.
+Core code for our system submitted to the **PsychEthicsEval competition (shared task)**.
 
 **[Read our paper — ACL Anthology](https://aclanthology.org/2026.multipsyche-1.13/)**
 
 The system combines per-option reasoning for multiple-choice questions (MCQ) with role-aware open-ended responses (OEQ). OEQ generation can retrieve relevant professional ethics standards using a local BGE encoder or a hosted embedding endpoint.
+
+## Competition data and availability
+
+This repository releases our competition system implementation, not the competition dataset. The MCQ and OEQ datasets were provided by the **competition organizers**. We are not permitted to redistribute these datasets and therefore **cannot upload them to GitHub**. No organizer-provided questions, reference answers or test sets are included in this repository.
+
+To reproduce the experiments, obtain the data directly from the organizers through their official access process and follow their data-use terms. The linked paper describes our competition system and experiments. The commands below use placeholder paths for data that users must obtain separately.
 
 ## Setup
 
